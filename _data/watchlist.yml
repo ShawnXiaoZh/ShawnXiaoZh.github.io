@@ -84,3 +84,11 @@
   added: "2026-12-11"
   status: todo
   note: "agent 写大部分代码后，code review 怎么扩展"
+
+- title: "Good writing, with or without an agent"
+  type: article
+  url: https://x.com/addyosmani/status/2130198795678015606
+  source: X · Addy Osmani
+  added: "2026-12-11"
+  status: todo
+  note: "有没有 agent 都适用的写作原则"
